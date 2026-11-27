@@ -1,0 +1,25 @@
+/* REX Esports — GPV Classic custom skin for beta URL generator. */
+.controller.custom { position:relative; width:1322px; height:967px; background: url('ps5-base.png') center / 100% 100% no-repeat; }
+.controller.custom.disconnected {opacity:.45;}
+.controller.custom :is(.triggers,.bumpers,.arrows,.sticks,.abxy,.dpad) {position:absolute; inset:0; width:100%;height:100%; pointer-events:none;}
+.controller.custom :is(.trigger,.bumper,.back,.start,.stick,.button,.face) {position:absolute; display:block; margin:0; right:auto; bottom:auto; background-repeat:no-repeat; opacity:0;}
+.controller.custom :is(.button,.face,.bumper,.back,.start).pressed {opacity:1;}
+.controller.custom .stick {opacity:1;}
+.controller.custom :is(.touchpad,.meta,.quadrant,.guide) {display:none;}
+.controller.custom .abxy .a {left:1012.665px;top:419.462px;width:87.000px;height:87.000px;background-image:url("ps5-buttons.png");background-size:400% 100%;background-position:0.0% 0.0%;}
+.controller.custom .abxy .b {left:1110.345px;top:329.923px;width:87.000px;height:87.000px;background-image:url("ps5-buttons.png");background-size:400% 100%;background-position:33.333333333333336% 0.0%;}
+.controller.custom .abxy .x {left:921.599px;top:328.396px;width:87.000px;height:87.000px;background-image:url("ps5-buttons.png");background-size:400% 100%;background-position:66.66666666666667% 0.0%;}
+.controller.custom .abxy .y {left:1011.648px;top:238.348px;width:87.000px;height:87.000px;background-image:url("ps5-buttons.png");background-size:400% 100%;background-position:100.0% 0.0%;}
+.controller.custom .dpad .up {left:211.936px;top:265.767px;width:92.000px;height:81.000px;background-image:url("ps5-dpad.png");background-size:400% 100%;background-position:0.0% 0.0%;}
+.controller.custom .dpad .down {left:211.936px;top:389.394px;width:92.000px;height:81.000px;background-image:url("ps5-dpad.png");background-size:400% 100%;background-position:33.333333333333336% 0.0%;}
+.controller.custom .dpad .left {left:150.378px;top:327.835px;width:92.000px;height:81.000px;background-image:url("ps5-dpad.png");background-size:400% 100%;background-position:66.66666666666667% 0.0%;}
+.controller.custom .dpad .right {left:272.477px;top:327.835px;width:92.000px;height:81.000px;background-image:url("ps5-dpad.png");background-size:400% 100%;background-position:100.0% 0.0%;}
+.controller.custom .arrows .back {left:331.564px;top:204.534px;width:42.000px;height:60.000px;background-image:url("ps5-arrows.png");background-size:200% 100%;background-position:0.0% 0.0%;}
+.controller.custom .arrows .start {left:935.450px;top:204.534px;width:42.000px;height:60.000px;background-image:url("ps5-arrows.png");background-size:200% 100%;background-position:100.0% 0.0%;}
+.controller.custom .triggers .left {left:185.690px;top:3.251px;width:174.000px;height:139.000px;background-image:url("ps5-triggers.png");background-size:200% 100%;background-position:0.0% 0.0%;}
+.controller.custom .triggers .right {left:962.551px;top:3.251px;width:174.000px;height:139.000px;background-image:url("ps5-triggers.png");background-size:200% 100%;background-position:100.0% 0.0%;}
+.controller.custom .bumpers .left {left:177.681px;top:142.396px;width:189.000px;height:52.000px;background-image:url("ps5-bumpers.png");background-size:200% 100%;background-position:0.0% 0.0%;}
+.controller.custom .bumpers .right {left:956.578px;top:142.396px;width:189.000px;height:52.000px;background-image:url("ps5-bumpers.png");background-size:200% 100%;background-position:100.0% 0.0%;}
+.controller.custom .sticks .left {left:376.340px;top:464.828px;width:159.000px;height:155.000px;background-image:url("ps5-sticks.png");background-size:200% 100%;background-position:0.0% 0.0%;}
+.controller.custom .sticks .right {left:786.393px;top:464.828px;width:159.000px;height:155.000px;background-image:url("ps5-sticks.png");background-size:200% 100%;background-position:0.0% 0.0%;}
+.controller.custom .stick.pressed {background-position:right top;}

@@ -1,0 +1,2 @@
+REX Esports — Gamepad Viewer V2 Classic CSS compatibility draft
+Host all files in one HTTPS directory (CSS must be served as text/css). Open https://beta.gamepadviewer.com/generate and select GPV Classic Skin; use the custom CSS URL option if available. This stylesheet uses classic .controller.custom selectors; it is not a native V2 editor import. If the generator only offers Edit CSS URL, this draft is not confirmed compatible with that field. Live beta markup and controller input were not tested. Recommended canvas 1322 x 967; adjust scale as needed.
